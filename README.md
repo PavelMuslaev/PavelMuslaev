@@ -61,3 +61,7 @@ These repositories illustrate my mentoring process; they are examples, not the f
 
 - [MediaDevice API — one student's project](https://github.com/PavelMuslaev/MediaDeviceApi-Miron): a guided backend project evolving from basic REST CRUD toward a more complete service.
 - [Python OOP & Testing — learning repository](https://github.com/PavelMuslaev/Sanya-Learn-OOP): lesson materials, assignments, student solutions and automated testing exercises.
+
+---
+
+<sub><strong>Fan art disclaimer:</strong> This profile features AI-generated, unofficial fan art for decorative purposes. The depicted characters and associated trademarks belong to their respective rights holders. This profile is not affiliated with, sponsored by, or endorsed by those rights holders. No ownership of their intellectual property is claimed.</sub>
