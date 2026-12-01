@@ -47,7 +47,7 @@ I build Python backends, explore full-stack development and help aspiring develo
 
 ## Education &amp; mentoring
 
-<img src="./assets/mentoring.svg" width="100%" alt="Mentoring workflow: foundations, guided practice, real projects, review and iteration">
+<img src="./assets/mentoring-art.webp" width="100%" alt="Mentoring workflow: foundations, guided practice, real projects, review and iteration">
 
 I teach **Python and C++** through individual learning paths, hands-on practice and project-based development. The aim is not just to write code, but to learn how developers work: clarify requirements, design a solution, deliver it in stages, test it and improve it through feedback.
 
