@@ -16,31 +16,27 @@ I build Python backends, explore full-stack development and help aspiring develo
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/Internet_Shop"><img width="100%" src="./assets/project-shop.svg" alt="Internet Shop — Django, HTMX, PostgreSQL, Stripe"></a><br>My first Django website: catalog, stock, shopping cart, checkout and payment integration.</td>
-<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/PsychoNavigatorAPI"><img width="100%" src="./assets/project-psycho.svg" alt="PsychoNavigator — FastAPI, React, Telegram"></a><br>A questionnaire system with shared API and separate web and Telegram clients.</td>
+<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/Internet_Shop"><img width="100%" src="./assets/project-shop-art.webp" alt="Internet Shop — Django, HTMX, PostgreSQL, Stripe"></a><br>My first Django website: catalog, stock, shopping cart, checkout and payment integration.</td>
+<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/PsychoNavigatorAPI"><img width="100%" src="./assets/project-psycho-art.webp" alt="PsychoNavigator — FastAPI, React, Telegram"></a><br>A questionnaire system with shared API and separate web and Telegram clients.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/document-search"><img width="100%" src="./assets/project-search.svg" alt="Document Search — FastAPI, PostgreSQL, Elasticsearch"></a><br>Document ingestion, full-text search and relational persistence in a containerized service.</td>
-<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/SleepAnalyzerWeb"><img width="100%" src="./assets/project-sleep.svg" alt="SleepAnalyzer — Flask, NumPy, Plotly"></a><br>Wearable sleep data analysis and interactive visualizations.</td>
+<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/document-search"><img width="100%" src="./assets/project-search-art.webp" alt="Document Search — FastAPI, PostgreSQL, Elasticsearch"></a><br>Document ingestion, full-text search and relational persistence in a containerized service.</td>
+<td width="50%" valign="top"><a href="https://github.com/PavelMuslaev/SleepAnalyzerWeb"><img width="100%" src="./assets/project-sleep-art.webp" alt="SleepAnalyzer — Flask, NumPy, Plotly"></a><br>Wearable sleep data analysis and interactive visualizations.</td>
 </tr>
 </table>
 
 ### System spotlight · PsychoNavigator
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
-  <img alt="Web and Telegram clients share a FastAPI backend for questions and scoring" src="./assets/architecture-dark.svg" width="100%">
-</picture>
+<img alt="Web and Telegram clients share a FastAPI backend for questions and scoring" src="./assets/architecture-art.webp" width="100%">
 
 [Backend API](https://github.com/PavelMuslaev/PsychoNavigatorAPI) · [Web client](https://github.com/PavelMuslaev/PsychoNavigatorWeb) · [Telegram client](https://github.com/PavelMuslaev/Psycho_navigatorbot)
 
 ## Technical toolkit
 
 <p align="center">
-  <img src="./assets/toolkit-gauls.svg" width="82" alt="" aria-hidden="true">
+  <img src="./assets/toolkit-gauls-art.webp" width="82" alt="" aria-hidden="true">
   <img width="450" src="https://skillicons.dev/icons?i=py,cpp,fastapi,django,flask,postgres,redis,elasticsearch,docker,nginx,git,githubactions,react,ts&amp;perline=7" alt="Python, C++, FastAPI, Django, Flask, PostgreSQL, Redis, Elasticsearch, Docker, Nginx, Git, GitHub Actions, React and TypeScript">
-  <img src="./assets/toolkit-olaf.svg" width="82" alt="" aria-hidden="true">
+  <img src="./assets/toolkit-olaf-art.webp" width="82" alt="" aria-hidden="true">
 </p>
 
 | Backend &amp; APIs | Data &amp; infrastructure | Quality &amp; tooling |
