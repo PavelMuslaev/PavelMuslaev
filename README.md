@@ -38,7 +38,9 @@ I build Python backends, explore full-stack development and help aspiring develo
 ## Technical toolkit
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=py,cpp,fastapi,django,flask,postgres,redis,elasticsearch,docker,nginx,git,githubactions,react,ts&amp;perline=7" alt="Python, C++, FastAPI, Django, Flask, PostgreSQL, Redis, Elasticsearch, Docker, Nginx, Git, GitHub Actions, React and TypeScript">
+  <img src="./assets/toolkit-gauls.svg" width="82" alt="" aria-hidden="true">
+  <img width="450" src="https://skillicons.dev/icons?i=py,cpp,fastapi,django,flask,postgres,redis,elasticsearch,docker,nginx,git,githubactions,react,ts&amp;perline=7" alt="Python, C++, FastAPI, Django, Flask, PostgreSQL, Redis, Elasticsearch, Docker, Nginx, Git, GitHub Actions, React and TypeScript">
+  <img src="./assets/toolkit-olaf.svg" width="82" alt="" aria-hidden="true">
 </p>
 
 | Backend &amp; APIs | Data &amp; infrastructure | Quality &amp; tooling |
