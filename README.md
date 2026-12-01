@@ -12,6 +12,20 @@ I build Python backends, explore full-stack development and help aspiring develo
 
 **My focus:** async Python · API design · relational databases · system architecture · automated testing.
 
+## Technical toolkit
+
+<p align="center">
+  <img src="./assets/toolkit-gauls-art.webp" width="82" alt="" aria-hidden="true">
+  <img width="450" src="https://skillicons.dev/icons?i=py,cpp,fastapi,django,flask,postgres,redis,elasticsearch,docker,nginx,git,githubactions,react,ts&amp;perline=7" alt="Python, C++, FastAPI, Django, Flask, PostgreSQL, Redis, Elasticsearch, Docker, Nginx, Git, GitHub Actions, React and TypeScript">
+  <img src="./assets/toolkit-olaf-art.webp" width="82" alt="" aria-hidden="true">
+</p>
+
+| Backend &amp; APIs | Data &amp; infrastructure | Quality &amp; tooling |
+| --- | --- | --- |
+| FastAPI · Django · Flask | PostgreSQL · Redis · Elasticsearch | pytest · Ruff · uv |
+| asyncio · Pydantic · aiogram | SQLAlchemy · Alembic · Docker | Git · GitHub Actions |
+| HTTPX · aiohttp · JWT | S3-compatible storage · Nginx | API contracts · Code review |
+
 ## Featured work
 
 <table>
@@ -30,20 +44,6 @@ I build Python backends, explore full-stack development and help aspiring develo
 <img alt="Web and Telegram clients share a FastAPI backend for questions and scoring" src="./assets/architecture-art.webp" width="100%">
 
 [Backend API](https://github.com/PavelMuslaev/PsychoNavigatorAPI) · [Web client](https://github.com/PavelMuslaev/PsychoNavigatorWeb) · [Telegram client](https://github.com/PavelMuslaev/Psycho_navigatorbot)
-
-## Technical toolkit
-
-<p align="center">
-  <img src="./assets/toolkit-gauls-art.webp" width="82" alt="" aria-hidden="true">
-  <img width="450" src="https://skillicons.dev/icons?i=py,cpp,fastapi,django,flask,postgres,redis,elasticsearch,docker,nginx,git,githubactions,react,ts&amp;perline=7" alt="Python, C++, FastAPI, Django, Flask, PostgreSQL, Redis, Elasticsearch, Docker, Nginx, Git, GitHub Actions, React and TypeScript">
-  <img src="./assets/toolkit-olaf-art.webp" width="82" alt="" aria-hidden="true">
-</p>
-
-| Backend &amp; APIs | Data &amp; infrastructure | Quality &amp; tooling |
-| --- | --- | --- |
-| FastAPI · Django · Flask | PostgreSQL · Redis · Elasticsearch | pytest · Ruff · uv |
-| asyncio · Pydantic · aiogram | SQLAlchemy · Alembic · Docker | Git · GitHub Actions |
-| HTTPX · aiohttp · JWT | S3-compatible storage · Nginx | API contracts · Code review |
 
 ## Education &amp; mentoring
 
