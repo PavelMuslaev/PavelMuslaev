@@ -1,4 +1,4 @@
-<img alt="Pavel Muslaev — Python Backend Developer and Mentor. Building software. Growing engineers." src="./assets/header-cartoon.webp" width="100%">
+<img alt="Pavel Muslaev — Python Backend Developer and Mentor. Building software. Growing engineers." src="./assets/header-cartoon-fixed.webp" width="100%">
 
 <p align="center">
   <a href="#featured-work"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6756C7?style=for-the-badge" alt="Explore projects"></a>
