@@ -39,17 +39,6 @@ I build Python backends, explore full-stack development and help aspiring develo
 
 [Backend API](https://github.com/PavelMuslaev/PsychoNavigatorAPI) · [Web client](https://github.com/PavelMuslaev/PsychoNavigatorWeb) · [Telegram client](https://github.com/PavelMuslaev/Psycho_navigatorbot)
 
-### More from my workshop
-
-| Project | Focus |
-| --- | --- |
-| [VrRAD](https://github.com/PavelMuslaev/VrRAD) | Virtual excursion website with Unity WebGL builds |
-| [BotMather](https://github.com/PavelMuslaev/BotMather) | Async Telegram bot experiments with aiogram |
-| [Alien Invasion](https://github.com/PavelMuslaev/AlienInvasionGame/tree/master/ProjectClasses) | Early Python game code and object-oriented design |
-| [Popular GitHub Python Projects](https://github.com/PavelMuslaev/PopularProjectsPythonGitHub) | GitHub API exploration and data visualization |
-| [Hacker News](https://github.com/PavelMuslaev/HackingNews) | Public API experiments |
-| [Random Walk](https://github.com/PavelMuslaev/RandomWalk) · [Dice simulation](https://github.com/PavelMuslaev/Histogram_of_-a_cube_roll) | Early simulation and visualization exercises |
-
 ## Technical toolkit
 
 <p align="center">
