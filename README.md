@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Pavel Muslaev — Python Backend Developer and Mentor. Building software. Growing engineers." src="./assets/header-dark.svg" width="100%">
-</picture>
+<img alt="Pavel Muslaev — Python Backend Developer and Mentor. Building software. Growing engineers." src="./assets/header-cartoon.webp" width="100%">
 
 <p align="center">
   <a href="#featured-work"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-6756C7?style=for-the-badge" alt="Explore projects"></a>
