@@ -88,8 +88,12 @@ These repositories illustrate my mentoring process; they are examples, not the f
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/PavelMuslaev#contribution-activity"><img alt="Public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=PavelMuslaev&amp;bg_color=10182b&amp;color=b9a5ff&amp;line=70f2db&amp;point=f5f7ff&amp;area=true&amp;hide_border=true" width="100%"></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img alt="Public project repository commit activity: 101 authored commits from September 7 to December 1, 2026" src="./assets/activity-dark.svg" width="100%">
+</picture>
 
-[Contribution history](https://github.com/PavelMuslaev#contribution-activity) · [All public repositories](https://github.com/PavelMuslaev?tab=repositories)
+<sub>Snapshot through December 1, 2026 (UTC). Counts authored commits on default branches of public project repositories, excluding this profile repository; not the full GitHub contribution calendar.</sub>
+
+[Live contribution history](https://github.com/PavelMuslaev#contribution-activity) · [All public repositories](https://github.com/PavelMuslaev?tab=repositories)
